@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>סבא ישראל והפתק הקדוש - Na Nach Nachma Nachman Meuman</title>
+    <meta name="description" content="The miraculous story of Saba Israel and the holy Petek - Na Nach Nachma Nachman Meuman">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&family=Cinzel:wght@400;600;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,700;1,400&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --gold: #D4AF37;
+            --deep-blue: #0A1628;
+            --fire: #FF6B35;
+            --white: #FFFFFF;
+            --cream: #FAF8F3;
+            --shadow: rgba(0, 0, 0, 0.3);
+        }
+        
+        body {
+            font-family: 'Frank Ruhl Libre', 'Cormorant Garamond', serif;
+            background: var(--deep-blue);
+            color: var(--cream);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+        
+        [dir="ltr"] body {
+            font-family: 'Cormorant Garamond', 'Cinzel', serif;
+        }
+        
+        /* Animated Background */
+        .mystical-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--deep-blue) 0%, #1a2744 50%, var(--deep-blue) 100%);
+            z-index: -1;
+            overflow: hidden;
+        }
+        
+        .mystical-bg::before {
+            content: '';
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: float 60s linear infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(-50%, -50%); }
+        }
+        
+        /* Language Selector */
+        .lang-selector {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            max-width: 200px;
+        }
+        
+        .lang-btn {
+            background: rgba(212, 175, 55, 0.2);
+            border: 2px solid var(--gold);
+            color: var(--gold);
+            padding: 8px 12px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 12px;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+        
+        .lang-btn:hover, .lang-btn.active {
+            background: var(--gold);
+            color: var(--deep-blue);
+            transform: scale(1.1);
+            box-shadow: 0 0 20px var(--gold);
+        }
+        
+        /* Header */
+        header {
+            text-align: center;
+            padding: 120px 20px 60px;
+            position: relative;
+        }
+        
+        .main-title {
+            font-family: 'Cinzel', 'Frank Ruhl Libre', serif;
+            font-size: clamp(2.5rem, 8vw, 5rem);
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--gold), var(--fire), var(--gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 20px;
+            text-shadow: 0 0 40px rgba(212, 175, 55, 0.5);
+            animation: glow 3s ease-in-out infinite alternate;
+        }
+        
+        @keyframes glow {
+            from { filter: drop-shadow(0 0 10px var(--gold)); }
+            to { filter: drop-shadow(0 0 30px var(--fire)); }
+        }
+        
+        .subtitle {
+            font-size: clamp(1.2rem, 3vw, 2rem);
+            color: var(--gold);
+            margin-bottom: 10px;
+            font-weight: 300;
+            letter-spacing: 3px;
+        }
+        
+        .mantra {
+            font-size: clamp(1.5rem, 4vw, 3rem);
+            color: var(--fire);
+            font-weight: bold;
+            margin-top: 30px;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 0.8; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.05); }
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        /* Sections */
+        section {
+            margin-bottom: 80px;
+            opacity: 0;
+            transform: translateY(50px);
+            animation: fadeInUp 1s ease forwards;
+        }
+        
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        section:nth-child(2) { animation-delay: 0.2s; }
+        section:nth-child(3) { animation-delay: 0.4s; }
+        section:nth-child(4) { animation-delay: 0.6s; }
+        
+        h2 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            color: var(--gold);
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+            padding-bottom: 20px;
+        }
+        
+        h2::after {
+            content: '✦';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            color: var(--fire);
+            font-size: 1.5rem;
+        }
+        
+        /* Petek Section */
+        .petek-container {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(255, 107, 53, 0.1));
+            border: 3px solid var(--gold);
+            border-radius: 20px;
+            padding: 40px;
+            margin: 40px 0;
+            position: relative;
+            box-shadow: 0 20px 60px var(--shadow), 0 0 100px rgba(212, 175, 55, 0.3);
+            backdrop-filter: blur(10px);
+        }
+        
+        .petek-text {
+            font-size: clamp(1.3rem, 3vw, 2rem);
+            line-height: 2;
+            text-align: center;
+            color: var(--cream);
+            font-weight: 400;
+            margin: 30px 0;
+            padding: 20px;
+            background: rgba(10, 22, 40, 0.6);
+            border-radius: 10px;
+        }
+        
+        .petek-hebrew {
+            font-family: 'Frank Ruhl Libre', serif;
+            font-size: clamp(1.5rem, 3.5vw, 2.5rem);
+            font-weight: 700;
+        }
+        
+        /* Biography Cards */
+        .bio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .bio-card {
+            background: linear-gradient(135deg, rgba(26, 39, 68, 0.8), rgba(10, 22, 40, 0.9));
+            border: 2px solid var(--gold);
+            border-radius: 15px;
+            padding: 30px;
+            transition: all 0.5s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .bio-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.1), transparent);
+            opacity: 0;
+            transition: opacity 0.5s;
+        }
+        
+        .bio-card:hover::before {
+            opacity: 1;
+        }
+        
+        .bio-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(212, 175, 55, 0.4);
+            border-color: var(--fire);
+        }
+        
+        .bio-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border: 3px solid var(--gold);
+        }
+        
+        .bio-name {
+            font-size: 1.8rem;
+            color: var(--gold);
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .bio-dates {
+            color: var(--fire);
+            font-style: italic;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        
+        .bio-text {
+            color: var(--cream);
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+        
+        /* Story Section */
+        .story-content {
+            background: rgba(26, 39, 68, 0.6);
+            padding: 40px;
+            border-radius: 20px;
+            border-left: 5px solid var(--gold);
+            margin: 30px 0;
+        }
+        
+        .story-content p {
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+            line-height: 2;
+        }
+        
+        .highlight {
+            color: var(--fire);
+            font-weight: bold;
+        }
+        
+        /* Philosophy Section */
+        .philosophy-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .philosophy-card {
+            background: linear-gradient(135deg, rgba(255, 107, 53, 0.2), rgba(212, 175, 55, 0.2));
+            padding: 30px;
+            border-radius: 15px;
+            border: 2px solid var(--fire);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .philosophy-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 40px rgba(255, 107, 53, 0.5);
+        }
+        
+        .philosophy-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        
+        .philosophy-title {
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        
+        .philosophy-text {
+            color: var(--cream);
+            line-height: 1.6;
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 60px 20px;
+            background: rgba(10, 22, 40, 0.9);
+            border-top: 3px solid var(--gold);
+            margin-top: 80px;
+        }
+        
+        .footer-mantra {
+            font-size: 2.5rem;
+            color: var(--fire);
+            font-weight: bold;
+            margin-bottom: 20px;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        
+        .footer-credit {
+            color: var(--gold);
+            font-size: 1.2rem;
+            margin-top: 20px;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .lang-selector {
+                top: 10px;
+                right: 10px;
+                max-width: 150px;
+            }
+            
+            .lang-btn {
+                padding: 6px 10px;
+                font-size: 11px;
+            }
+            
+            header {
+                padding: 80px 15px 40px;
+            }
+            
+            .petek-container {
+                padding: 25px;
+            }
+            
+            .bio-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* Language visibility */
+        .lang-content {
+            display: none;
+        }
+        
+        .lang-content.active {
+            display: block;
+        }
+        
+        /* RTL/LTR support */
+        [dir="rtl"] {
+            text-align: right;
+        }
+        
+        [dir="ltr"] {
+            text-align: left;
+        }
+        
+        [dir="ltr"] h2, [dir="ltr"] .petek-text {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="mystical-bg"></div>
+    
+    <!-- Language Selector -->
+    <div class="lang-selector">
+        <button class="lang-btn active" onclick="setLang('he')" data-lang="he">עברית</button>
+        <button class="lang-btn" onclick="setLang('en')" data-lang="en">English</button>
+        <button class="lang-btn" onclick="setLang('fr')" data-lang="fr">Français</button>
+        <button class="lang-btn" onclick="setLang('es')" data-lang="es">Español</button>
+        <button class="lang-btn" onclick="setLang('ru')" data-lang="ru">Русский</button>
+    </div>
+    
+    <!-- Hebrew Content -->
+    <div class="lang-content active" data-lang="he">
+        <header>
+            <h1 class="main-title">הפתק הקדוש</h1>
+            <p class="subtitle">סיפורו של סבא ישראל דב בער אדסר</p>
+            <p class="mantra">נ נח נחמ נחמן מאומן</p>
+        </header>
+        
+        <div class="container">
+            <!-- Petek Story -->
+            <section>
+                <h2>סיפור הפתק המופלא</h2>
+                <div class="story-content">
+                    <p>בשנת תרפ"ב (1922), בעיצומו של צום יום כיפור, עבר רבי ישראל דב בער אדסר (סבא ישראל) ניסיון רוחני קשה. בגיל 34, כשהרגיש חולשה גדולה מהצום, נכנס לתוך הספרייה ואכל משהו כדי לשמור על חייו.</p>
+                    <p>שנים רבות סבל מתחושת אשמה נוראית על המעשה הזה. עד שביום אחד, בשנת תרפ"ב (1922), כשפתח את הספר "שבחי הר"ן", נפל משם <span class="highlight">פתק מופלא</span> שכתוב עליו בכתב יד:</p>
+                </div>
+                
+                <div class="petek-container">
+                    <h3 style="color: var(--gold); text-align: center; margin-bottom: 20px;">הפתק המקורי</h3>
+                    <div class="petek-text petek-hebrew">
+                        היה קשה מאוד לרדת אליך<br>
+                        ולהעלותך קשה עוד יותר<br>
+                        על כן החזיקו בי במאוד מאוד<br>
+                        ובעבור שאתה מדביק עצמך אלי<br>
+                        אני אדביק את עצמי אליך<br>
+                        אמצאך בכל מקום שתהיה<br><br>
+                        <span style="font-size: 2rem; color: var(--fire);">נ נח נחמ נחמן מאומן</span><br><br>
+                        אני אהיה אתך תמיד<br>
+                        ר' ישראל דב בער אדסר
+                    </div>
+                    <p style="text-align: center; color: var(--gold); margin-top: 30px; font-size: 1.2rem;">
+                        הפתק נחשב למופת אלוהי - מכתב מרבי נחמן מברסלב שנשלח דרך עולמות רוחניים לסבא ישראל
+                    </p>
+                </div>
+            </section>
+            
+            <!-- Biographies -->
+            <section>
+                <h2>שושלת הברסלב</h2>
+                <div class="bio-grid">
+                    <div class="bio-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Rabbi_Nachman_of_Breslov.jpg/400px-Rabbi_Nachman_of_Breslov.jpg" alt="רבי נחמן מברסלב" class="bio-image">
+                        <h3 class="bio-name">רבי נחמן מברסלב</h3>
+                        <p class="bio-dates">1772-1810</p>
+                        <p class="bio-text">נין הבעל שם טוב, מייסד החסידות הברסלבית. תורתו מתמקדת בשמחה, תפילה, והתקרבות לה' דרך פשטות ואמת. תורותיו כוללות את הליקוטי מוהר"ן, סיפורי מעשיות, והתפילה הידועה "נחמי א-לוהי".</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Rabbi_Noson.jpg/400px-Rabbi_Noson.jpg" alt="רבי נתן מברסלב" class="bio-image">
+                        <h3 class="bio-name">רבי נתן מברסלב</h3>
+                        <p class="bio-dates">1780-1844</p>
+                        <p class="bio-text">תלמידו המובהק של רבי נחמן. רשם ופרסם את כל תורות רבו, כתב את ליקוטי הלכות ועוד. הקדיש את חייו להפצת תורת רבי נחמן ולשמירה על שלמות החסידות הברסלבית.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <div style="height: 250px; background: linear-gradient(135deg, var(--gold), var(--fire)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 5rem; margin-bottom: 20px; border: 3px solid var(--gold);">
+                            🕎
+                        </div>
+                        <h3 class="bio-name">רבי ישראל קרדונר</h3>
+                        <p class="bio-dates">המאה ה-19</p>
+                        <p class="bio-text">מגדולי החסידים הברסלבים שהיה ידוע בקדושתו ובדבקותו. היה מורה רוחני של סבא ישראל והשפיע עליו רבות בנעוריו.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <div style="height: 250px; background: linear-gradient(135deg, var(--deep-blue), var(--gold)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 5rem; margin-bottom: 20px; border: 3px solid var(--gold);">
+                            📿
+                        </div>
+                        <h3 class="bio-name">רבי משה ברסלבר</h3>
+                        <p class="bio-dates">המאה ה-19-20</p>
+                        <p class="bio-text">מצדיקי ברסלב, ידוע בתורתו הנפלאה ובמסירות נפשו להפצת תורת רבי נחמן. השפיע על דור שלם של חסידים.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Rabbi_Yisroel_Ber_Odesser.jpg/400px-Rabbi_Yisroel_Ber_Odesser.jpg" alt="סבא ישראל" class="bio-image">
+                        <h3 class="bio-name">סבא ישראל דב בער אדסר</h3>
+                        <p class="bio-dates">1888-1994 (חי 106 שנים!)</p>
+                        <p class="bio-text">מגלה הפתק הקדוש. חי חיים של צניעות ופשטות עד גיל 72, כשגילה את הפתק לעולם. הקים את תנועת "נ נח" והפיץ את השמחה והאמונה בארץ ובעולם. ידוע בשמחתו העצומה, בריקודיו ובאהבתו הבלתי מוגבלת לכל יהודי.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <div style="height: 250px; background: linear-gradient(135deg, var(--fire), var(--gold), var(--fire)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 6rem; margin-bottom: 20px; border: 3px solid var(--fire); animation: pulse 2s ease-in-out infinite;">
+                            🔥
+                        </div>
+                        <h3 class="bio-name">נ נח נחמ נחמן מאומן</h3>
+                        <p class="bio-dates">הסוד הגדול</p>
+                        <p class="bio-text">השם הקדוש שהתגלה בפתק. ארבע אותיות שמביעות את שמו של רבי נחמן בדרך מיוחדת: נ (נחמן) + נח (שתי אותיות) + נחמ (שלוש) + נחמן (ארבע) + מאומן. זהו כלי רוחני להתקרבות, לשמחה, ולגאולה.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Philosophy -->
+            <section>
+                <h2>הפילוסופיה של נ נח</h2>
+                <div class="philosophy-grid">
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">😊</div>
+                        <h3 class="philosophy-title">שמחה</h3>
+                        <p class="philosophy-text">השמחה היא עיקר הכל. דרך שמחה אמיתית מגיעים לה' ומתגברים על כל המכשולים.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">🎵</div>
+                        <h3 class="philosophy-title">מוזיקה וריקוד</h3>
+                        <p class="philosophy-text">הניגון והריקוד הם כלים קדושים לעבודת ה'. דרך המוזיקה מתעלים הנשמות.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">📢</div>
+                        <h3 class="philosophy-title">הפצה</h3>
+                        <p class="philosophy-text">להפיץ את האור והאמת בכל מקום. כל אחד יכול להיות שליח להביא שמחה ואמונה לעולם.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">🙏</div>
+                        <h3 class="philosophy-title">פשטות</h3>
+                        <p class="philosophy-text">לעבוד את ה' בפשטות ובתמימות, בלי חכמות מיותרות. הפשטות היא העיקר.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">❤️</div>
+                        <h3 class="philosophy-title">אהבת ישראל</h3>
+                        <p class="philosophy-text">לאהוב כל יהודי ללא תנאי, לקרב את הרחוקים ולהביא כולם לאור.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">⚡</div>
+                        <h3 class="philosophy-title">כוח הפתק</h3>
+                        <p class="philosophy-text">הפתק הוא מתנה מהשמיים. מי שמחזיק בו ובסגולותיו - זוכה לישועות ונסים.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    
+    <!-- English Content -->
+    <div class="lang-content" data-lang="en">
+        <header>
+            <h1 class="main-title">The Holy Petek</h1>
+            <p class="subtitle">The Story of Saba Israel Dov Ber Odesser</p>
+            <p class="mantra">Na Nach Nachma Nachman Meuman</p>
+        </header>
+        
+        <div class="container">
+            <section>
+                <h2>The Miraculous Story of the Petek</h2>
+                <div class="story-content">
+                    <p>In the year 1922, during Yom Kippur fast, Rabbi Israel Dov Ber Odesser (Saba Israel) underwent a severe spiritual trial. At age 34, feeling extreme weakness from fasting, he entered the library and ate something to preserve his life.</p>
+                    <p>For many years he suffered terrible guilt over this act. Until one day in 1922, when he opened the book "Shivchei HaRan", a <span class="highlight">miraculous note</span> fell out with handwritten text:</p>
+                </div>
+                
+                <div class="petek-container">
+                    <h3 style="color: var(--gold); text-align: center; margin-bottom: 20px;">The Original Petek</h3>
+                    <div class="petek-text">
+                        It was very difficult to descend to you<br>
+                        And to raise you up is even more difficult<br>
+                        Therefore they strengthen me very, very much<br>
+                        And because you attach yourself to me<br>
+                        I will attach myself to you<br>
+                        I will find you wherever you are<br><br>
+                        <span style="font-size: 2rem; color: var(--fire);">Na Nach Nachma Nachman Meuman</span><br><br>
+                        I will be with you always<br>
+                        R' Israel Dov Ber Odesser
+                    </div>
+                    <p style="text-align: center; color: var(--gold); margin-top: 30px; font-size: 1.2rem;">
+                        The Petek is considered a divine miracle - a letter from Rabbi Nachman of Breslov sent through spiritual realms to Saba Israel
+                    </p>
+                </div>
+            </section>
+            
+            <section>
+                <h2>The Breslev Lineage</h2>
+                <div class="bio-grid">
+                    <div class="bio-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Rabbi_Nachman_of_Breslov.jpg/400px-Rabbi_Nachman_of_Breslov.jpg" alt="Rabbi Nachman of Breslov" class="bio-image">
+                        <h3 class="bio-name">Rabbi Nachman of Breslov</h3>
+                        <p class="bio-dates">1772-1810</p>
+                        <p class="bio-text">Great-grandson of the Baal Shem Tov, founder of Breslov Chassidut. His teachings focus on joy, prayer, and drawing close to God through simplicity and truth. His works include Likutey Moharan, Sipurey Ma'asiyot, and the famous prayer "Nachem Elohai".</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Rabbi_Noson.jpg/400px-Rabbi_Noson.jpg" alt="Rabbi Nathan of Breslov" class="bio-image">
+                        <h3 class="bio-name">Rabbi Nathan of Breslov</h3>
+                        <p class="bio-dates">1780-1844</p>
+                        <p class="bio-text">The foremost disciple of Rabbi Nachman. He recorded and published all his master's teachings, wrote Likutey Halakhot and more. He dedicated his life to spreading Rabbi Nachman's Torah and preserving the integrity of Breslev Chassidut.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <div style="height: 250px; background: linear-gradient(135deg, var(--gold), var(--fire)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 5rem; margin-bottom: 20px; border: 3px solid var(--gold);">
+                            🕎
+                        </div>
+                        <h3 class="bio-name">Rabbi Israel Karduner</h3>
+                        <p class="bio-dates">19th Century</p>
+                        <p class="bio-text">One of the great Breslev Chassidim known for his holiness and devotion. He was Saba Israel's spiritual mentor and greatly influenced him in his youth.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <div style="height: 250px; background: linear-gradient(135deg, var(--deep-blue), var(--gold)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 5rem; margin-bottom: 20px; border: 3px solid var(--gold);">
+                            📿
+                        </div>
+                        <h3 class="bio-name">Rabbi Moshe Breslover</h3>
+                        <p class="bio-dates">19th-20th Century</p>
+                        <p class="bio-text">One of the tzaddikim of Breslov, known for his wonderful Torah and self-sacrifice in spreading Rabbi Nachman's teachings. He influenced an entire generation of Chassidim.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Rabbi_Yisroel_Ber_Odesser.jpg/400px-Rabbi_Yisroel_Ber_Odesser.jpg" alt="Saba Israel" class="bio-image">
+                        <h3 class="bio-name">Saba Israel Dov Ber Odesser</h3>
+                        <p class="bio-dates">1888-1994 (lived 106 years!)</p>
+                        <p class="bio-text">Discoverer of the Holy Petek. He lived a life of humility and simplicity until age 72, when he revealed the Petek to the world. He established the "Na Nach" movement and spread joy and faith throughout Israel and the world. Known for his tremendous joy, dancing, and unlimited love for every Jew.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <div style="height: 250px; background: linear-gradient(135deg, var(--fire), var(--gold), var(--fire)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 6rem; margin-bottom: 20px; border: 3px solid var(--fire); animation: pulse 2s ease-in-out infinite;">
+                            🔥
+                        </div>
+                        <h3 class="bio-name">Na Nach Nachma Nachman Meuman</h3>
+                        <p class="bio-dates">The Great Secret</p>
+                        <p class="bio-text">The holy name revealed in the Petek. Four letters expressing Rabbi Nachman's name in a special way: Na (Nachman) + Nach (two letters) + Nachma (three) + Nachman (four) + MeUman. This is a spiritual tool for drawing close, for joy, and for redemption.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section>
+                <h2>The Na Nach Philosophy</h2>
+                <div class="philosophy-grid">
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">😊</div>
+                        <h3 class="philosophy-title">Joy</h3>
+                        <p class="philosophy-text">Joy is the essence of everything. Through true joy we come close to God and overcome all obstacles.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">🎵</div>
+                        <h3 class="philosophy-title">Music & Dance</h3>
+                        <p class="philosophy-text">Melody and dance are holy tools for serving God. Through music, souls are elevated.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">📢</div>
+                        <h3 class="philosophy-title">Spreading (Hafatsa)</h3>
+                        <p class="philosophy-text">To spread light and truth everywhere. Everyone can be a messenger to bring joy and faith to the world.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">🙏</div>
+                        <h3 class="philosophy-title">Simplicity</h3>
+                        <p class="philosophy-text">To serve God with simplicity and innocence, without unnecessary cleverness. Simplicity is the essence.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">❤️</div>
+                        <h3 class="philosophy-title">Love of Israel</h3>
+                        <p class="philosophy-text">To love every Jew unconditionally, to bring close those who are distant and bring everyone to the light.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">⚡</div>
+                        <h3 class="philosophy-title">Power of the Petek</h3>
+                        <p class="philosophy-text">The Petek is a gift from Heaven. Whoever holds onto it and its powers - merits salvations and miracles.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    
+    <!-- French Content -->
+    <div class="lang-content" data-lang="fr">
+        <header>
+            <h1 class="main-title">Le Petek Sacré</h1>
+            <p class="subtitle">L'Histoire de Saba Israel Dov Ber Odesser</p>
+            <p class="mantra">Na Nach Nachma Nachman Meuman</p>
+        </header>
+        
+        <div class="container">
+            <section>
+                <h2>L'Histoire Miraculeuse du Petek</h2>
+                <div class="story-content">
+                    <p>En 1922, pendant le jeûne de Yom Kippour, Rabbi Israel Dov Ber Odesser (Saba Israel) a traversé une épreuve spirituelle sévère. À 34 ans, se sentant extrêmement faible à cause du jeûne, il entra dans la bibliothèque et mangea quelque chose pour préserver sa vie.</p>
+                    <p>Pendant de nombreuses années, il souffrit d'une culpabilité terrible pour cet acte. Jusqu'au jour où, en 1922, en ouvrant le livre "Shivchei HaRan", un <span class="highlight">note miraculeuse</span> tomba avec un texte manuscrit :</p>
+                </div>
+                
+                <div class="petek-container">
+                    <h3 style="color: var(--gold); text-align: center; margin-bottom: 20px;">Le Petek Original</h3>
+                    <div class="petek-text">
+                        Il était très difficile de descendre vers toi<br>
+                        Et te faire monter est encore plus difficile<br>
+                        C'est pourquoi ils me renforcent très, très fort<br>
+                        Et parce que tu t'attaches à moi<br>
+                        Je m'attacherai à toi<br>
+                        Je te trouverai où que tu sois<br><br>
+                        <span style="font-size: 2rem; color: var(--fire);">Na Nach Nachma Nachman Meuman</span><br><br>
+                        Je serai toujours avec toi<br>
+                        R' Israel Dov Ber Odesser
+                    </div>
+                    <p style="text-align: center; color: var(--gold); margin-top: 30px; font-size: 1.2rem;">
+                        Le Petek est considéré comme un miracle divin - une lettre du Rabbi Nachman de Breslov envoyée à travers les royaumes spirituels à Saba Israel
+                    </p>
+                </div>
+            </section>
+            
+            <section>
+                <h2>La Lignée de Breslev</h2>
+                <div class="bio-grid">
+                    <div class="bio-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Rabbi_Nachman_of_Breslov.jpg/400px-Rabbi_Nachman_of_Breslov.jpg" alt="Rabbi Nachman de Breslov" class="bio-image">
+                        <h3 class="bio-name">Rabbi Nachman de Breslov</h3>
+                        <p class="bio-dates">1772-1810</p>
+                        <p class="bio-text">Arrière-petit-fils du Baal Shem Tov, fondateur du hassidisme de Breslov. Ses enseignements se concentrent sur la joie, la prière et le rapprochement avec Dieu par la simplicité et la vérité. Ses œuvres incluent Likoutey Moharan, Sipourey Maassiyot et la célèbre prière "Nahem Elohai".</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Rabbi_Noson.jpg/400px-Rabbi_Noson.jpg" alt="Rabbi Nathan de Breslov" class="bio-image">
+                        <h3 class="bio-name">Rabbi Nathan de Breslov</h3>
+                        <p class="bio-dates">1780-1844</p>
+                        <p class="bio-text">Le disciple principal du Rabbi Nachman. Il a enregistré et publié tous les enseignements de son maître, écrit Likoutey Halakhot et plus. Il a consacré sa vie à répandre la Torah du Rabbi Nachman et à préserver l'intégrité du hassidisme de Breslov.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <div style="height: 250px; background: linear-gradient(135deg, var(--gold), var(--fire)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 5rem; margin-bottom: 20px; border: 3px solid var(--gold);">
+                            🕎
+                        </div>
+                        <h3 class="bio-name">Rabbi Israel Karduner</h3>
+                        <p class="bio-dates">19ème Siècle</p>
+                        <p class="bio-text">L'un des grands hassidim de Breslov connu pour sa sainteté et sa dévotion. Il était le mentor spirituel de Saba Israel et l'a grandement influencé dans sa jeunesse.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <div style="height: 250px; background: linear-gradient(135deg, var(--deep-blue), var(--gold)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 5rem; margin-bottom: 20px; border: 3px solid var(--gold);">
+                            📿
+                        </div>
+                        <h3 class="bio-name">Rabbi Moshe Breslover</h3>
+                        <p class="bio-dates">19ème-20ème Siècle</p>
+                        <p class="bio-text">L'un des tzaddikim de Breslov, connu pour sa Torah merveilleuse et son sacrifice de soi dans la diffusion des enseignements du Rabbi Nachman. Il a influencé toute une génération de hassidim.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Rabbi_Yisroel_Ber_Odesser.jpg/400px-Rabbi_Yisroel_Ber_Odesser.jpg" alt="Saba Israel" class="bio-image">
+                        <h3 class="bio-name">Saba Israel Dov Ber Odesser</h3>
+                        <p class="bio-dates">1888-1994 (a vécu 106 ans !)</p>
+                        <p class="bio-text">Découvreur du Petek Sacré. Il a vécu une vie d'humilité et de simplicité jusqu'à 72 ans, quand il a révélé le Petek au monde. Il a établi le mouvement "Na Nach" et a répandu la joie et la foi en Israël et dans le monde. Connu pour sa joie immense, sa danse et son amour illimité pour chaque Juif.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <div style="height: 250px; background: linear-gradient(135deg, var(--fire), var(--gold), var(--fire)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 6rem; margin-bottom: 20px; border: 3px solid var(--fire); animation: pulse 2s ease-in-out infinite;">
+                            🔥
+                        </div>
+                        <h3 class="bio-name">Na Nach Nachma Nachman Meuman</h3>
+                        <p class="bio-dates">Le Grand Secret</p>
+                        <p class="bio-text">Le nom sacré révélé dans le Petek. Quatre lettres exprimant le nom du Rabbi Nachman d'une manière spéciale : Na (Nachman) + Nach (deux lettres) + Nachma (trois) + Nachman (quatre) + MeOuman. C'est un outil spirituel pour se rapprocher, pour la joie et pour la rédemption.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section>
+                <h2>La Philosophie Na Nach</h2>
+                <div class="philosophy-grid">
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">😊</div>
+                        <h3 class="philosophy-title">Joie</h3>
+                        <p class="philosophy-text">La joie est l'essence de tout. Par la vraie joie, nous nous rapprochons de Dieu et surmontons tous les obstacles.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">🎵</div>
+                        <h3 class="philosophy-title">Musique & Danse</h3>
+                        <p class="philosophy-text">La mélodie et la danse sont des outils sacrés pour servir Dieu. Par la musique, les âmes s'élèvent.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">📢</div>
+                        <h3 class="philosophy-title">Diffusion (Hafatsa)</h3>
+                        <p class="philosophy-text">Répandre la lumière et la vérité partout. Chacun peut être un messager pour apporter joie et foi au monde.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">🙏</div>
+                        <h3 class="philosophy-title">Simplicité</h3>
+                        <p class="philosophy-text">Servir Dieu avec simplicité et innocence, sans intelligence inutile. La simplicité est l'essence.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">❤️</div>
+                        <h3 class="philosophy-title">Amour d'Israël</h3>
+                        <p class="philosophy-text">Aimer chaque Juif inconditionnellement, rapprocher ceux qui sont éloignés et amener tous à la lumière.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">⚡</div>
+                        <h3 class="philosophy-title">Pouvoir du Petek</h3>
+                        <p class="philosophy-text">Le Petek est un cadeau du Ciel. Celui qui s'y accroche et à ses pouvoirs - mérite des salvations et des miracles.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    
+    <!-- Spanish Content -->
+    <div class="lang-content" data-lang="es">
+        <header>
+            <h1 class="main-title">El Petek Sagrado</h1>
+            <p class="subtitle">La Historia de Saba Israel Dov Ber Odesser</p>
+            <p class="mantra">Na Nach Nachma Nachman Meuman</p>
+        </header>
+        
+        <div class="container">
+            <section>
+                <h2>La Historia Milagrosa del Petek</h2>
+                <div class="story-content">
+                    <p>En 1922, durante el ayuno de Yom Kipur, el Rabino Israel Dov Ber Odesser (Saba Israel) atravesó una prueba espiritual severa. A los 34 años, sintiéndose extremadamente débil por el ayuno, entró en la biblioteca y comió algo para preservar su vida.</p>
+                    <p>Durante muchos años sufrió una culpa terrible por este acto. Hasta que un día en 1922, al abrir el libro "Shivjei HaRan", cayó una <span class="highlight">nota milagrosa</span> con texto manuscrito:</p>
+                </div>
+                
+                <div class="petek-container">
+                    <h3 style="color: var(--gold); text-align: center; margin-bottom: 20px;">El Petek Original</h3>
+                    <div class="petek-text">
+                        Fue muy difícil descender a ti<br>
+                        Y elevarte es aún más difícil<br>
+                        Por eso me fortalecen mucho, mucho<br>
+                        Y porque te apegas a mí<br>
+                        Me apegaré a ti<br>
+                        Te encontraré dondequiera que estés<br><br>
+                        <span style="font-size: 2rem; color: var(--fire);">Na Nach Nachma Nachman Meuman</span><br><br>
+                        Estaré contigo siempre<br>
+                        R' Israel Dov Ber Odesser
+                    </div>
+                    <p style="text-align: center; color: var(--gold); margin-top: 30px; font-size: 1.2rem;">
+                        El Petek es considerado un milagro divino - una carta del Rabino Najman de Breslov enviada a través de reinos espirituales a Saba Israel
+                    </p>
+                </div>
+            </section>
+            
+            <section>
+                <h2>El Linaje de Breslev</h2>
+                <div class="bio-grid">
+                    <div class="bio-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Rabbi_Nachman_of_Breslov.jpg/400px-Rabbi_Nachman_of_Breslov.jpg" alt="Rabino Najman de Breslov" class="bio-image">
+                        <h3 class="bio-name">Rabino Najman de Breslov</h3>
+                        <p class="bio-dates">1772-1810</p>
+                        <p class="bio-text">Bisnieto del Baal Shem Tov, fundador del jasidismo de Breslov. Sus enseñanzas se centran en la alegría, la oración y acercarse a Dios a través de la simplicidad y la verdad. Sus obras incluyen Likutei Moharan, Sipurei Maasiot y la famosa oración "Najem Elohai".</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Rabbi_Noson.jpg/400px-Rabbi_Noson.jpg" alt="Rabino Natán de Breslov" class="bio-image">
+                        <h3 class="bio-name">Rabino Natán de Breslov</h3>
+                        <p class="bio-dates">1780-1844</p>
+                        <p class="bio-text">El discípulo principal del Rabino Najman. Registró y publicó todas las enseñanzas de su maestro, escribió Likutei Halajot y más. Dedicó su vida a difundir la Torá del Rabino Najman y preservar la integridad del jasidismo de Breslov.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <div style="height: 250px; background: linear-gradient(135deg, var(--gold), var(--fire)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 5rem; margin-bottom: 20px; border: 3px solid var(--gold);">
+                            🕎
+                        </div>
+                        <h3 class="bio-name">Rabino Israel Karduner</h3>
+                        <p class="bio-dates">Siglo 19</p>
+                        <p class="bio-text">Uno de los grandes jasidim de Breslov conocido por su santidad y devoción. Fue el mentor espiritual de Saba Israel y lo influenció grandemente en su juventud.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <div style="height: 250px; background: linear-gradient(135deg, var(--deep-blue), var(--gold)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 5rem; margin-bottom: 20px; border: 3px solid var(--gold);">
+                            📿
+                        </div>
+                        <h3 class="bio-name">Rabino Moshé Breslover</h3>
+                        <p class="bio-dates">Siglos 19-20</p>
+                        <p class="bio-text">Uno de los tzadikim de Breslov, conocido por su maravillosa Torá y sacrificio propio en difundir las enseñanzas del Rabino Najman. Influyó en toda una generación de jasidim.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Rabbi_Yisroel_Ber_Odesser.jpg/400px-Rabbi_Yisroel_Ber_Odesser.jpg" alt="Saba Israel" class="bio-image">
+                        <h3 class="bio-name">Saba Israel Dov Ber Odesser</h3>
+                        <p class="bio-dates">1888-1994 (¡vivió 106 años!)</p>
+                        <p class="bio-text">Descubridor del Petek Sagrado. Vivió una vida de humildad y simplicidad hasta los 72 años, cuando reveló el Petek al mundo. Estableció el movimiento "Na Nach" y difundió la alegría y la fe en Israel y el mundo. Conocido por su tremenda alegría, baile y amor ilimitado por cada judío.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <div style="height: 250px; background: linear-gradient(135deg, var(--fire), var(--gold), var(--fire)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 6rem; margin-bottom: 20px; border: 3px solid var(--fire); animation: pulse 2s ease-in-out infinite;">
+                            🔥
+                        </div>
+                        <h3 class="bio-name">Na Nach Nachma Nachman Meuman</h3>
+                        <p class="bio-dates">El Gran Secreto</p>
+                        <p class="bio-text">El nombre sagrado revelado en el Petek. Cuatro letras que expresan el nombre del Rabino Najman de una manera especial: Na (Najman) + Nach (dos letras) + Nachma (tres) + Nachman (cuatro) + MeUman. Es una herramienta espiritual para acercarse, para la alegría y para la redención.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section>
+                <h2>La Filosofía Na Nach</h2>
+                <div class="philosophy-grid">
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">😊</div>
+                        <h3 class="philosophy-title">Alegría</h3>
+                        <p class="philosophy-text">La alegría es la esencia de todo. A través de la verdadera alegría nos acercamos a Dios y superamos todos los obstáculos.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">🎵</div>
+                        <h3 class="philosophy-title">Música y Danza</h3>
+                        <p class="philosophy-text">La melodía y la danza son herramientas sagradas para servir a Dios. A través de la música, las almas se elevan.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">📢</div>
+                        <h3 class="philosophy-title">Difusión (Hafatsa)</h3>
+                        <p class="philosophy-text">Difundir la luz y la verdad en todas partes. Todos pueden ser mensajeros para traer alegría y fe al mundo.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">🙏</div>
+                        <h3 class="philosophy-title">Simplicidad</h3>
+                        <p class="philosophy-text">Servir a Dios con simplicidad e inocencia, sin astucias innecesarias. La simplicidad es la esencia.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">❤️</div>
+                        <h3 class="philosophy-title">Amor a Israel</h3>
+                        <p class="philosophy-text">Amar a cada judío incondicionalmente, acercar a los distantes y traer a todos a la luz.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">⚡</div>
+                        <h3 class="philosophy-title">Poder del Petek</h3>
+                        <p class="philosophy-text">El Petek es un regalo del Cielo. Quien se aferra a él y a sus poderes - merece salvaciones y milagros.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    
+    <!-- Russian Content -->
+    <div class="lang-content" data-lang="ru">
+        <header>
+            <h1 class="main-title">Святой Петек</h1>
+            <p class="subtitle">История Сабы Израэля Дов Бера Одессера</p>
+            <p class="mantra">На Нах Нахма Нахман Меуман</p>
+        </header>
+        
+        <div class="container">
+            <section>
+                <h2>Чудесная История Петека</h2>
+                <div class="story-content">
+                    <p>В 1922 году, во время поста Йом Кипур, рабби Израэль Дов Бер Одессер (Саба Израэль) прошёл через серьёзное духовное испытание. В 34 года, чувствуя крайнюю слабость от поста, он вошёл в библиотеку и съел что-то, чтобы сохранить свою жизнь.</p>
+                    <p>Много лет он страдал от ужасной вины за этот поступок. До тех пор, пока однажды в 1922 году, когда он открыл книгу "Шивхей ХаРан", из неё выпала <span class="highlight">чудесная записка</span> с рукописным текстом:</p>
+                </div>
+                
+                <div class="petek-container">
+                    <h3 style="color: var(--gold); text-align: center; margin-bottom: 20px;">Оригинальный Петек</h3>
+                    <div class="petek-text">
+                        Было очень трудно спуститься к тебе<br>
+                        И поднять тебя ещё труднее<br>
+                        Поэтому меня укрепляют очень, очень сильно<br>
+                        И поскольку ты привязываешься ко мне<br>
+                        Я привяжусь к тебе<br>
+                        Я найду тебя, где бы ты ни был<br><br>
+                        <span style="font-size: 2rem; color: var(--fire);">На Нах Нахма Нахман Меуман</span><br><br>
+                        Я всегда буду с тобой<br>
+                        Р' Израэль Дов Бер Одессер
+                    </div>
+                    <p style="text-align: center; color: var(--gold); margin-top: 30px; font-size: 1.2rem;">
+                        Петек считается божественным чудом - письмом от рабби Нахмана из Браслава, посланным через духовные миры Сабе Израэлю
+                    </p>
+                </div>
+            </section>
+            
+            <section>
+                <h2>Линия Браслава</h2>
+                <div class="bio-grid">
+                    <div class="bio-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Rabbi_Nachman_of_Breslov.jpg/400px-Rabbi_Nachman_of_Breslov.jpg" alt="Рабби Нахман из Браслава" class="bio-image">
+                        <h3 class="bio-name">Рабби Нахман из Браслава</h3>
+                        <p class="bio-dates">1772-1810</p>
+                        <p class="bio-text">Правнук Баал Шем Това, основатель хасидизма Браслава. Его учения сосредоточены на радости, молитве и приближении к Богу через простоту и истину. Его работы включают Ликутей Моаран, Сипурей Маасийот и знаменитую молитву "Нахем Элохай".</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Rabbi_Noson.jpg/400px-Rabbi_Noson.jpg" alt="Рабби Натан из Браслава" class="bio-image">
+                        <h3 class="bio-name">Рабби Натан из Браслава</h3>
+                        <p class="bio-dates">1780-1844</p>
+                        <p class="bio-text">Главный ученик рабби Нахмана. Он записал и опубликовал все учения своего учителя, написал Ликутей Алахот и многое другое. Он посвятил свою жизнь распространению Торы рабби Нахмана и сохранению целостности хасидизма Браслава.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <div style="height: 250px; background: linear-gradient(135deg, var(--gold), var(--fire)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 5rem; margin-bottom: 20px; border: 3px solid var(--gold);">
+                            🕎
+                        </div>
+                        <h3 class="bio-name">Рабби Израэль Кардунер</h3>
+                        <p class="bio-dates">19 век</p>
+                        <p class="bio-text">Один из великих хасидов Браслава, известный своей святостью и преданностью. Он был духовным наставником Сабы Израэля и сильно повлиял на него в молодости.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <div style="height: 250px; background: linear-gradient(135deg, var(--deep-blue), var(--gold)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 5rem; margin-bottom: 20px; border: 3px solid var(--gold);">
+                            📿
+                        </div>
+                        <h3 class="bio-name">Рабби Моше Браславер</h3>
+                        <p class="bio-dates">19-20 века</p>
+                        <p class="bio-text">Один из цадиков Браслава, известный своей замечательной Торой и самопожертвованием в распространении учений рабби Нахмана. Он повлиял на целое поколение хасидов.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Rabbi_Yisroel_Ber_Odesser.jpg/400px-Rabbi_Yisroel_Ber_Odesser.jpg" alt="Саба Израэль" class="bio-image">
+                        <h3 class="bio-name">Саба Израэль Дов Бер Одессер</h3>
+                        <p class="bio-dates">1888-1994 (прожил 106 лет!)</p>
+                        <p class="bio-text">Открыватель Святого Петека. Он жил жизнью смирения и простоты до 72 лет, когда открыл Петек миру. Он основал движение "На Нах" и распространил радость и веру по всему Израилю и миру. Известен своей огромной радостью, танцами и безграничной любовью к каждому еврею.</p>
+                    </div>
+                    
+                    <div class="bio-card">
+                        <div style="height: 250px; background: linear-gradient(135deg, var(--fire), var(--gold), var(--fire)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 6rem; margin-bottom: 20px; border: 3px solid var(--fire); animation: pulse 2s ease-in-out infinite;">
+                            🔥
+                        </div>
+                        <h3 class="bio-name">На Нах Нахма Нахман Меуман</h3>
+                        <p class="bio-dates">Великая Тайна</p>
+                        <p class="bio-text">Святое имя, открытое в Петеке. Четыре буквы, выражающие имя рабби Нахмана особым образом: На (Нахман) + Нах (две буквы) + Нахма (три) + Нахман (четыре) + МеУман. Это духовный инструмент для приближения, для радости и для искупления.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section>
+                <h2>Философия На Нах</h2>
+                <div class="philosophy-grid">
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">😊</div>
+                        <h3 class="philosophy-title">Радость</h3>
+                        <p class="philosophy-text">Радость - суть всего. Через истинную радость мы приближаемся к Богу и преодолеваем все препятствия.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">🎵</div>
+                        <h3 class="philosophy-title">Музыка и Танец</h3>
+                        <p class="philosophy-text">Мелодия и танец - священные инструменты служения Богу. Через музыку души возвышаются.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">📢</div>
+                        <h3 class="philosophy-title">Распространение (Афаца)</h3>
+                        <p class="philosophy-text">Распространять свет и истину повсюду. Каждый может быть посланником, чтобы принести радость и веру в мир.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">🙏</div>
+                        <h3 class="philosophy-title">Простота</h3>
+                        <p class="philosophy-text">Служить Богу с простотой и невинностью, без ненужной мудрости. Простота - это суть.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">❤️</div>
+                        <h3 class="philosophy-title">Любовь к Израилю</h3>
+                        <p class="philosophy-text">Любить каждого еврея безусловно, приближать отдалённых и приводить всех к свету.</p>
+                    </div>
+                    
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">⚡</div>
+                        <h3 class="philosophy-title">Сила Петека</h3>
+                        <p class="philosophy-text">Петек - дар с Небес. Тот, кто держится за него и его силы - заслуживает спасений и чудес.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    
+    <footer>
+        <p class="footer-mantra">נ נח נחמ נחמן מאומן 🔥</p>
+        <p class="footer-credit">Built with ❤️ by DreamNova</p>
+    </footer>
+    
+    <script>
+        // Language switcher
+        function setLang(lang) {
+            // Hide all content
+            document.querySelectorAll('.lang-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // Show selected language content
+            document.querySelector(`.lang-content[data-lang="${lang}"]`).classList.add('active');
+            
+            // Update buttons
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            document.querySelector(`.lang-btn[data-lang="${lang}"]`).classList.add('active');
+            
+            // Update HTML attributes
+            const html = document.documentElement;
+            if (lang === 'he') {
+                html.setAttribute('lang', 'he');
+                html.setAttribute('dir', 'rtl');
+            } else {
+                html.setAttribute('lang', lang);
+                html.setAttribute('dir', 'ltr');
+            }
+        }
+        
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+        
+        // Parallax effect on scroll
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const mysticalBg = document.querySelector('.mystical-bg::before');
+            if (mysticalBg) {
+                mysticalBg.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+        });
+    </script>
+</body>
+</html>
